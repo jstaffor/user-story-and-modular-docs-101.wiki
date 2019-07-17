@@ -37,4 +37,5 @@ new assembly so that the line `_Contribution made by:_ {user}` now displays _you
 5. Test that the repo builds upstream and preview your changes.
 
 6. If the repo builds successfully, finally create a PR and await a review :)
+
 NOTE: Please ensure that you (1) include a description of the user story and (2) explain the *value* that your user story adds to the repo.
